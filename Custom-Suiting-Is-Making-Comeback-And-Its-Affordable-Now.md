@@ -4,7 +4,7 @@ The true beneficiaries of online custom suiting services are men of this era str
 
 What next drags you towards the idea of [**Custom made dress shirts**](http://www.customstitchers.com/) after exclusiveness? Yes it is the perfect fit for your unique body size. Made to measure is a genuine option for bulky, over sized or thinner entities who find it hard to fit in regular accustomed sizes. Fashion relation with digital innovators brought the unique evolution and ultimate solution to this industry. 3D body scanner, webcams and digital portals are catering best use for taking customer's accurate measurement while sitting hundred miles apart.
 
-![](http://1.bp.blogspot.com/-x0dAKuCeCh8/UXJHVETifGI/AAAAAAAABoE/buTuwCBFmfw/s320/3.jpg)
+ ![](http://www.bestcustomshirt.com/images/Lavander-1.jpg)
 
 Knowing the fact, apart from casual dressing, dress shirt attire is supposed to gratify a formal setting whereas men are bound to experiment on a few alteration roll around upon up market fabric, precise cuts and fine stitching. Yet the option is still present to play around on available patterns and colors to sizzle your formal outlook with a little insight of prevailing trends. A little hassle may faced when you go after for exclusive design you have to put off quality and when your preference are made on quality there left a few styling and hence to meet the both ends money matters. For the better experience online suiting services provided with Fashionist and styling expert views that lift up what matter you the most and does not hurt your pocket too. a personal connection, overseas shipping and on the go communication are other plus added to the online tailoring services.
 
